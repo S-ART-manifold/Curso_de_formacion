@@ -29,7 +29,7 @@ import pandas as pd
 # ============================================================
 # PARÁMETROS DEL ALUMNO (MODIFICA SOLO ESTO)
 # ============================================================
-EPS_LOW_VOLTAGE_V = 3.6          # He cambiado el umbral a 3.6 V
+EPS_LOW_VOLTAGE_V = 3.5          # He cambiado el umbral a 3.6 V
 EPS_LOW_MIN_DURATION_S = 5       # He cambiado el tiempo mínimo a 5 s
 
 THERMAL_HIGH_TEMP_C = 45.0       # he cambiado el umbral a 45 ºC
